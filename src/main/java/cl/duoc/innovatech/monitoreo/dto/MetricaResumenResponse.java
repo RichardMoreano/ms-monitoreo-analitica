@@ -1,19 +1,10 @@
 package cl.duoc.innovatech.monitoreo.dto;
 
-import lombok.*;
-
+import lombok.Data;
 import java.time.LocalDateTime;
 
-/**
- * DTO de salida que resume la métrica registrada para consumo por el frontend u otros servicios.
- */
-@Getter
-@Setter
-@NoArgsConstructor
-@AllArgsConstructor
-@Builder
+@Data
 public class MetricaResumenResponse {
-
     private Long id;
     private String tipoEvento;
     private String componente;
